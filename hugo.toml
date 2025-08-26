@@ -1,0 +1,28 @@
+baseURL = 'https://example.org/' # 先不用管，后面会改
+languageCode = 'en-us'
+title = '我的新博客'
+theme = 'hugo-theme-stack' # <--- 就是这行，确保它存在且正确
+
+# 为了让主题正常工作，还需要添加以下配置
+[params]
+  # 设置主页封面图片
+  home_cover = 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80'
+
+[menu]
+  # 配置导航栏菜单
+  [[menu.main]]
+    identifier = 'posts'
+    name = '文章'
+    url = '/posts/'
+    weight = 1
+
+  [[menu.main]]
+    identifier = 'tags'
+    name = '标签'
+    url = '/tags/'
+    weight = 2
+
+# 启用评论等功能（可先按此配置）
+[services]
+  [services.disqus]
+    shortname = 'your-disqus-shortname' # 先不用管，后续可配置评论
